@@ -1,0 +1,18 @@
+{
+  "name": "codex-direct-zh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Keep Codex Desktop in Chinese on direct connections, with optional legacy UI.",
+  "scripts": {
+    "inject": "node scripts/inject.mjs",
+    "inspect": "node scripts/inspect.mjs",
+    "privacy": "node scripts/check-privacy.mjs"
+  },
+  "dependencies": {
+    "classic-level": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

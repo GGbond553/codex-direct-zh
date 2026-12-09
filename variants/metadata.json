@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T06:21:59.332Z",
+  "source": {
+    "app": "Codex Desktop",
+    "release": "26.1201.41126",
+    "note": "Sanitized Statsig evaluation snapshot; no user identity, IP, token, cookie, or chat content."
+  },
+  "variants": {
+    "oldUi": {
+      "file": "old-ui.json",
+      "bytes": 4665187,
+      "sha256": "8340166dbc87ad75785cd93ecbf3799c6d1d0db1ec26180dc65f0294ccc93c65",
+      "gates": 1235,
+      "dynamicConfigs": 2451,
+      "layers": 503,
+      "newUiGate": null,
+      "permissionModeGate": true,
+      "i18nLayer": {
+        "locale_source": "IDE",
+        "enable_i18n": true
+      }
+    },
+    "newUi": {
+      "file": "new-ui.json",
+      "bytes": 4665842,
+      "sha256": "ac02d82ed2feb92e8de83449067b79f32013433e41683143eb66966a6cd78798",
+      "gates": 1236,
+      "dynamicConfigs": 2451,
+      "layers": 503,
+      "newUiGate": true,
+      "permissionModeGate": true,
+      "i18nLayer": {
+        "locale_source": "IDE",
+        "enable_i18n": true
+      }
+    }
+  },
+  "removedFields": [
+    "evaluated_keys",
+    "derived_fields",
+    "full_checksum",
+    "company_lcut",
+    "target_app_used",
+    "can_record_session",
+    "session_recording_rate",
+    "recording_blocked",
+    "session_recording_privacy_settings"
+  ],
+  "documentedGates": {
+    "newUi": "3085093835",
+    "permissionMode": "4226282475",
+    "i18nLayer": "72216192"
+  }
+}
