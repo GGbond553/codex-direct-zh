@@ -1,5 +1,7 @@
 # Codex Direct Zh
 
+> GitHub: <https://github.com/GGbond553/codex-direct-zh>
+
 **让 Codex Desktop 在国内网络直连、API Key / 中转站、第三方模型环境下保持中文界面；可选旧版 UI 或新版 UI，并尽量保留 Computer Use、浏览器、插件和权限模式等能力。**
 
 > 非 OpenAI 官方项目。只写入 Codex 的用户数据（Statsig Local Storage），不修改 `ChatGPT.app` / `ChatGPT.exe`，不注入代理，不要求 ChatGPT 登录。
